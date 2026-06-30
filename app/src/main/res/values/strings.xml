@@ -1,0 +1,64 @@
+<resources>
+    <string name="app_name">FitPath</string>
+    <string name="gender_title">What\'s your\ngender?</string>
+    <string name="gender_info">This will help us tailor your workout to match your metabolic rate perfectly.</string>
+    <string name="male">Male</string>
+    <string name="female">Female</string>
+    <string name="other_gender">Other / I\'d rather not say</string>
+    <string name="choose_level">Choose Your Level</string>
+    <string name="beginner">Beginner</string>
+    <string name="intermediate">Intermediate</string>
+    <string name="advanced">Advanced</string>
+    <string name="next">Next</string>
+    <string name="focus_title">What\'s your\nfocus area?</string>
+    <string name="arm">Arm</string>
+    <string name="shoulder">Shoulder</string>
+    <string name="chest">Chest</string>
+    <string name="abs">Abs</string>
+    <string name="leg">Leg</string>
+    <string name="full_body">Full Body</string>
+
+    <string name="goal_title">What\'s your\nmain goal?</string>
+    <string name="goal_info">Your goal shapes your workout. We\'ll tailor the best mix of cardio and strength training for you!</string>
+    <string name="lose_weight">Lose\nWeight</string>
+    <string name="build_muscle">Build\nMuscle</string>
+    <string name="keep_fit">Keep Fit</string>
+
+    <string name="body_shape_title">What\'s your\ncurrent body shape?</string>
+    <string name="medium">Medium</string>
+    <string name="flabby">Flabby</string>
+    <string name="skinny">Skinny</string>
+    <string name="muscular">Muscular</string>
+
+    <string name="birth_year_title">What\'s your birth\nyear?</string>
+    <string name="birth_year_info">This will help us tailor workouts to suit your body\'s capabilities and ensure safe training.</string>
+
+    <string name="height_title">What\'s your\nheight?</string>
+    <string name="height_info">We\'ll calculate your BMI and adjust workouts to best suit your physique!</string>
+
+    <string name="weight_title">What\'s your current\nweight?</string>
+    <string name="current_bmi">Your Current BMI</string>
+    <string name="bmi_great_figure">You\'ve got a great figure!\nKeep it up!</string>
+
+    <string name="frequency_title">How often would\nyou like to work out?</string>
+    <string name="times_per_week">%1$d times / week</string>
+    <string name="less">Less</string>
+    <string name="more">More</string>
+
+    <string name="level_title">How would you rate\nyour fitness level?</string>
+    <string name="beginner_desc">I\'m new to fitness</string>
+    <string name="intermediate_desc">I usually work out a few\ntimes a week</string>
+    <string name="advanced_desc">I\'m experienced and I\nwant to push my limits</string>
+
+    <string name="home_title">MASSIVE UPPER\nBODY</string>
+    <string name="week_n">Week %1$d</string>
+    <string name="start">START</string>
+    <string name="progress_status">%1$d / %2$d</string>
+
+    <string name="workout_list_title">FULL BODY POWER BOOST</string>
+    <string name="stage_1">Stage 1: Healthy Habit Begins</string>
+    <string name="day_n">Day %1$d</string>
+    <string name="start_now">Start Now</string>
+    <string name="promo_title">30% OFF!</string>
+    <string name="promo_desc">0,08 US$/day</string>
+</resources>

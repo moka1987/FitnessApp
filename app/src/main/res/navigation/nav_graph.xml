@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/genderFragment">
+
+    <fragment
+        android:id="@+id/genderFragment"
+        android:name="com.example.fitpath.GenderFragment"
+        android:label="Gender Selection"
+        tools:layout="@layout/fragment_gender">
+        <action
+            android:id="@+id/action_genderFragment_to_focusAreaFragment"
+            app:destination="@id/focusAreaFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/focusAreaFragment"
+        android:name="com.example.fitpath.FocusAreaFragment"
+        android:label="Focus Area"
+        tools:layout="@layout/fragment_focus_area">
+        <argument
+            android:name="isMale"
+            app:argType="boolean" />
+        <action
+            android:id="@+id/action_focusAreaFragment_to_goalFragment"
+            app:destination="@id/goalFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/goalFragment"
+        android:name="com.example.fitpath.GoalFragment"
+        android:label="Main Goal"
+        tools:layout="@layout/fragment_goal">
+        <action
+            android:id="@+id/action_goalFragment_to_bodyShapeFragment"
+            app:destination="@id/bodyShapeFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/bodyShapeFragment"
+        android:name="com.example.fitpath.BodyShapeFragment"
+        android:label="Body Shape"
+        tools:layout="@layout/fragment_body_shape">
+        <action
+            android:id="@+id/action_bodyShapeFragment_to_birthYearFragment"
+            app:destination="@id/birthYearFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/birthYearFragment"
+        android:name="com.example.fitpath.BirthYearFragment"
+        android:label="Birth Year"
+        tools:layout="@layout/fragment_birth_year">
+        <action
+            android:id="@+id/action_birthYearFragment_to_heightFragment"
+            app:destination="@id/heightFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/heightFragment"
+        android:name="com.example.fitpath.HeightFragment"
+        android:label="Height Selection"
+        tools:layout="@layout/fragment_height">
+        <action
+            android:id="@+id/action_heightFragment_to_weightFragment"
+            app:destination="@id/weightFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/weightFragment"
+        android:name="com.example.fitpath.WeightFragment"
+        android:label="Weight Selection"
+        tools:layout="@layout/fragment_weight">
+        <action
+            android:id="@+id/action_weightFragment_to_frequencyFragment"
+            app:destination="@id/frequencyFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/frequencyFragment"
+        android:name="com.example.fitpath.FrequencyFragment"
+        android:label="Workout Frequency"
+        tools:layout="@layout/fragment_frequency">
+        <action
+            android:id="@+id/action_frequencyFragment_to_levelFragment"
+            app:destination="@id/levelFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/levelFragment"
+        android:name="com.example.fitpath.LevelFragment"
+        android:label="Level Selection"
+        tools:layout="@layout/fragment_level">
+        <action
+            android:id="@+id/action_levelFragment_to_homeFragment"
+            app:destination="@id/homeFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/timerFragment"
+        android:name="com.example.fitpath.TimerFragment"
+        android:label="Timer"
+        tools:layout="@layout/fragment_timer">
+        <action
+            android:id="@+id/action_timerFragment_to_homeFragment"
+            app:destination="@id/homeFragment" />
+        <action
+            android:id="@+id/action_timerFragment_to_workoutDetailFragment"
+            app:destination="@id/workoutDetailFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.example.fitpath.HomeFragment"
+        android:label="Home"
+        tools:layout="@layout/fragment_home">
+        <action
+            android:id="@+id/action_homeFragment_to_workoutDetailFragment"
+            app:destination="@id/workoutDetailFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/workoutDetailFragment"
+        android:name="com.example.fitpath.WorkoutDetailFragment"
+        android:label="Workout Detail"
+        tools:layout="@layout/fragment_workout_detail">
+        <argument
+            android:name="dayId"
+            app:argType="integer"
+            android:defaultValue="1" />
+        <action
+            android:id="@+id/action_workoutDetailFragment_to_exercisePlayerFragment"
+            app:destination="@id/exercisePlayerFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/exercisePlayerFragment"
+        android:name="com.example.fitpath.ExercisePlayerFragment"
+        android:label="Exercise Player"
+        tools:layout="@layout/fragment_exercise_player">
+        <argument
+            android:name="dayId"
+            app:argType="integer" />
+        <argument
+            android:name="initialExerciseIndex"
+            app:argType="integer"
+            android:defaultValue="0" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="com.example.fitpath.ProfileFragment"
+        android:label="Profile"
+        tools:layout="@layout/fragment_profile">
+        <action
+            android:id="@+id/action_profileFragment_to_settingsFragment"
+            app:destination="@id/settingsFragment" />
+        <action
+            android:id="@+id/action_profileFragment_to_profileGoalFragment"
+            app:destination="@id/profileGoalFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/settingsFragment"
+        android:name="com.example.fitpath.SettingsFragment"
+        android:label="Settings"
+        tools:layout="@layout/fragment_settings" />
+
+    <fragment
+        android:id="@+id/profileGoalFragment"
+        android:name="com.example.fitpath.ProfileGoalFragment"
+        android:label="My Profile &amp; Goal"
+        tools:layout="@layout/fragment_profile_goal" />
+
+</navigation>

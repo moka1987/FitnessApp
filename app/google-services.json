@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "211168519452",
+    "project_id": "fitpath-2c7e5",
+    "storage_bucket": "fitpath-2c7e5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:211168519452:android:0aa58528e3b5f40385c6d9",
+        "android_client_info": {
+          "package_name": "com.example.fitpath"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA4sBBWY3ay_yPnvb_bFGOoAcoFi_hu-t8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

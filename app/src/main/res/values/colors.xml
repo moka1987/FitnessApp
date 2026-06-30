@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#111111</color>
+    <color name="white">#FFFFFF</color>
+    <color name="bg_main">#FFFFFF</color>
+    <color name="card_bg">#F5F5F5</color>
+    <color name="text_main">#111111</color>
+    <color name="info_card_bg">#F2F5FF</color>
+    <color name="text_secondary">#666666</color>
+    <color name="text_title">#333333</color>
+    <color name="accent_blue">#3D5AFE</color>
+    <color name="divider_color">#EEEEEE</color>
+    <color name="other_bg">#F8F9FE</color>
+    <color name="bmi_underweight">#FFB300</color>
+    <color name="bmi_healthy">#4CAF50</color>
+    <color name="bmi_overweight">#F44336</color>
+</resources>
